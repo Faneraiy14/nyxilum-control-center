@@ -4,6 +4,8 @@
 
 Live system monitor written entirely in [NyxilumLang](https://github.com/Faneraiy14/NyxilumLang) — a single file (`main.nx`), no other language or library. At the same time, it's the ecosystem's flagship project: it deliberately exercises nearly the whole language in one coherent scenario, not as an artificial feature checklist.
 
+Part of [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.md), my personal software brand.
+
 ## What it does
 
 Run one file — get a web dashboard that:
